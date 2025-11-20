@@ -1,0 +1,10 @@
+
+{
+  "name": "DARKY",
+  "short_name": "DARKY",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "description": "A Rather Very Intelligent System."
+}

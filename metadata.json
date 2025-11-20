@@ -1,0 +1,7 @@
+{
+  "name": " darky",
+  "description": "A personalized AI assistant that listens to voice commands and responds with natural language. It can set reminders, control smart devices, and fetch information like weather.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
